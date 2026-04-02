@@ -1,0 +1,7 @@
+﻿DirectoryIndex index.html main.html index1.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^sitemap\.xml$ sitemap.xml [L]
+RewriteRule ^robots\.txt$ robots.txt [L]
+</IfModule>
